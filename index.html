@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIgentZ: ad agents that wait for your yes</title>
+<meta name="description" content="AIgentZ reads your Meta, Google and TikTok ad accounts, finds wasted spend and room to grow, and gives you a short list to approve. Nothing changes without your yes.">
+<meta property="og:title" content="AIgentZ: ad agents that wait for your yes">
+<meta property="og:description" content="Agents find wasted spend and room to grow across Meta, Google and TikTok. You approve. They carry it out and check the result.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="root"></div>
+<script type="text/plain" id="legacy-markup">
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+  <symbol id="logo" viewBox="0 0 354 59.822">
+    <g fill="currentColor">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M46.8069 58.7645H60.9988L39.7509 3.64797C38.9036 1.44989 36.7907 0 34.435 0H26.5638C24.2081 0 22.0952 1.44989 21.2479 3.64798L0 58.7645H14.1919L17.8942 48.8089L21.332 37.7961L25.168 27.1496C26.9818 22.1154 34.1072 22.1324 35.8971 27.1751L39.6669 37.7961L43.1046 48.8089L46.8069 58.7645Z"/>
+      <path d="M78.9453 58.7645H66.4282V0H78.9453V58.7645Z"/>
+      <path d="M123.996 59.8217C106.719 59.8217 92.6148 48.1175 92.6148 29.9109C92.6148 11.6176 106.719 0 123.996 0C136.16 0 143.829 6.06887 148.237 12.918L137.923 18.4667C135.191 14.3919 130.166 10.924 123.996 10.924C113.242 10.924 105.485 18.9869 105.485 29.9109C105.485 40.8348 113.242 48.8977 123.996 48.8977C129.196 48.8977 134.045 46.6436 136.425 44.4761V37.5403H120.911V26.7897H148.942V48.9844C142.948 55.5735 134.574 59.8217 123.996 59.8217Z"/>
+      <rect x="155.14" width="38.786" height="9.861" rx="2.849"/>
+      <rect x="155.14" y="48.97" width="38.786" height="9.861" rx="2.849"/>
+      <path d="M253.543 58.7645H241.466L213.435 20.4398V58.7645H200.918V0H213.788L241.026 36.915V0H253.543V58.7645Z"/>
+      <path d="M287.595 58.7645H280.687C277.541 58.7645 274.99 56.2137 274.99 53.0672V13.6424H263.499C260.352 13.6424 257.801 11.0916 257.801 7.94505V0H304.696V13.6424H287.595V58.7645Z"/>
+      <path transform="translate(309.3 0)" fill-rule="evenodd" clip-rule="evenodd" d="M39.178 57.4081C39.6864 58.2913 40.6278 58.8356 41.6469 58.8356H44.7019V46.1252H37.6102C35.419 46.1252 34.0482 48.4958 35.1413 50.3949L39.178 57.4081ZM24.6383 47.5528C24.1299 46.6696 23.1885 46.1252 22.1694 46.1252H18.2594L43.4916 12.4592C43.861 11.9662 44.0607 11.3668 44.0607 10.7507V2.84866C44.0607 1.27539 42.7853 0 41.2121 0H0V13.6069H28.8547L0 48.2691V55.987C0 57.5603 1.27539 58.8356 2.84865 58.8356H26.2061C28.3973 58.8356 29.7681 56.465 28.675 54.5659L24.6383 47.5528Z"/>
+    </g>
+    <rect x="155.14" y="24.65" width="38.786" height="9.861" rx="2.849" fill="var(--logo-bar, #0f6e7a)"/>
+  </symbol>
+</svg>
+
+<header class="nav">
+  <a class="nav-logo" href="#top" aria-label="AIgentZ, back to top"><svg width="118" height="20" aria-hidden="true"><use href="#logo"/></svg></a>
+  <nav aria-label="Primary">
+    <a href="#how">How it works</a>
+    <a href="#use">How to use it</a>
+    <a href="#advantages">Advantages</a>
+    <a href="#ai-search">AI search</a>
+    <a href="#control">Control</a>
+  </nav>
+  <a class="btn btn-ink btn-sm" href="#book">Book a live demo</a>
+</header>
+
+<main id="main">
+
+  <section class="hero wrap" id="top">
+    <h1>Ad agents that wait for your yes.</h1>
+    <p class="lede">They find wasted spend in Meta, Google and TikTok overnight. You approve the fixes.</p>
+    <div class="cta-row">
+      <a class="btn btn-ink" href="#book">Book a live demo</a>
+      <a class="btn btn-ghost" href="https://marketing-dashboard-new-sooty.vercel.app/">Explore a sample store</a>
+    </div>
+    <div class="app-run"><div class="app">
+    <div class="win" id="heroWin"><div class="scene"><img src="screens/overview.webp" width="1440" height="900" alt="The AIgentZ overview: spend, store revenue and return at the top, then lists of what’s working and what isn’t, each with a reason and a dollar figure."></div></div>
+    </div></div>
+    <div class="list" id="list">
+      <h2>This morning’s list</h2>
+      <ol>
+        <li class="chg" data-worth="18100" data-said="Google goes from $22,300 to $24,100 a week, moved from TikTok.">
+          <svg class="glyph" viewBox="0 0 56 50" aria-hidden="true"><rect class="g-a" x="10" y="6" width="14" height="38" rx="3"/><rect class="g-b" x="32" y="6" width="14" height="38" rx="3"/></svg>
+          <h3 id="c0">Shift budget to Google</h3>
+          <p class="val"><span class="old">$22,300/wk</span> <span class="new">$24,100</span></p>
+          <p class="est"><b>+$18,100</b>/mo est.</p>
+          <button class="btn" type="button" aria-describedby="c0">Approve</button>
+        </li>
+        <li class="chg" data-worth="4100" data-said="New ads are briefed for both.">
+          <svg class="glyph" viewBox="0 0 56 50" aria-hidden="true"><path class="g-fall" d="M6 12C18 13 24 22 32 30S44 38 50 39"/><path class="g-rise" pathLength="1" d="M6 39C18 37 24 30 32 21S44 11 50 10"/></svg>
+          <h3 id="c1">Replace two tired ads</h3>
+          <p class="val"><span class="old">Running</span> <span class="new">New brief</span></p>
+          <p class="est"><b>+$4,100</b>/mo est.</p>
+          <button class="btn" type="button" aria-describedby="c1">Approve</button>
+        </li>
+        <li class="chg" data-worth="1455" data-said="All three search terms are blocked.">
+          <svg class="glyph" viewBox="0 0 56 50" aria-hidden="true"><g class="g-terms"><path d="M8 13H44M8 25H34M8 37H39"/></g><path class="g-cut" pathLength="1" d="M8 44L48 6"/></svg>
+          <h3 id="c2">Block three dead searches</h3>
+          <p class="val"><span class="old">Showing</span> <span class="new">Blocked</span></p>
+          <p class="est"><b>+$1,455</b>/mo est.</p>
+          <button class="btn" type="button" aria-describedby="c2">Approve</button>
+        </li>
+      </ol>
+      <p id="tally">Sample store, nothing changed yet</p>
+      <p class="sr" id="said" role="status"></p>
+    </div>
+  </section>
+
+  <section class="reads wrap" aria-label="Works with">
+    <p>Reads from</p>
+    <ul class="brand-list">
+      <li><img class="brand-logo" src="https://cdn.simpleicons.org/meta/1877F2" alt="">Meta Ads</li>
+      <li><img class="brand-logo" src="https://cdn.simpleicons.org/googleads/4285F4" alt="">Google Ads</li>
+      <li><img class="brand-logo" src="https://cdn.simpleicons.org/tiktok/111111" alt="">TikTok Ads</li>
+      <li><img class="brand-logo" src="https://cdn.simpleicons.org/googleanalytics/F9AB00" alt="">Google Analytics 4</li>
+      <li><img class="brand-logo" src="https://cdn.simpleicons.org/shopify/008060" alt="">Shopify</li>
+    </ul>
+  </section>
+
+  <section class="how wrap" id="how">
+    <div class="head">
+      <h2>Three passes from signal to action. <span>You keep the final say.</span></h2>
+    </div>
+    <ol class="bars">
+      <li class="bar"><h3>Agents find it</h3><p>They read spend, search terms, creatives and audiences, then rank what they find by what it’s worth each month.</p><p class="fact"><b>12 found</b> worth about $36,555 a month</p></li>
+      <li class="bar bar-you"><h3>You approve it</h3><p>Each recommendation shows the reason, the evidence, the risk and a likely range. Say yes, resize it, or set it aside.</p><p class="fact"><b>$0 moved</b> until you press Approve</p></li>
+      <li class="bar"><h3>Agents carry it out</h3><p>They make the change, then come back in a week or two to show what happened against what they expected.</p><p class="fact"><b>+$570 so far</b> when $333 to $653 was expected</p></li>
+    </ol>
+  </section>
+
+  <section class="use" id="use">
+    <div class="use-run"><div class="wrap use-pin">
+      <div class="head">
+        <h2>From sign-in to Monday report. <span>Six steps, start to finish.</span></h2>
+      </div>
+      <div class="tour">
+        <div class="tour-view">
+          <div class="win" id="tourWin">
+            <div class="shot on" data-shot="connect"><img src="screens/connect.webp" width="1440" height="900" loading="lazy" alt="The connect screen, with Meta Ads, Google Ads, TikTok Ads, Google Analytics 4 and Shopify."></div>
+            <div class="shot" data-shot="overview"><img src="screens/overview.webp" width="1440" height="900" loading="lazy" alt="The overview, listing what’s working and what isn’t."></div>
+            <div class="shot" data-shot="today"><img src="screens/today.webp" width="1440" height="900" loading="lazy" alt="The Today list of recommendations, each with a monthly estimate."></div>
+            <div class="shot" data-shot="evidence"><img src="screens/evidence.webp" width="1440" height="900" loading="lazy" alt="A recommendation opened up, showing the estimate, the range and the budget change."></div>
+            <div class="shot" data-shot="plan"><img src="screens/plan.webp" width="1440" height="900" loading="lazy" alt="The Action Plan board, with work moving from approved to done."></div>
+            <div class="shot" data-shot="brief"><img src="screens/brief.webp" width="1440" height="900" loading="lazy" alt="The weekly executive brief."></div>
+            <i class="cursor" aria-hidden="true"></i>
+          </div>
+        </div>
+        <ol class="steps">
+          <li data-step="connect" class="on"><h3><button type="button" aria-expanded="true" aria-controls="s-connect"><span class="num">1</span>Connect your ad accounts</button></h3><div class="more" id="s-connect"><div><p>Pick Meta, Google or TikTok and sign in. It starts with read access, so nothing in your account can change.</p><p class="gain">One account is enough to start.</p></div></div></li>
+          <li data-step="overview"><h3><button type="button" aria-expanded="false" aria-controls="s-overview"><span class="num">2</span>Read the overview</button></h3><div class="more" id="s-overview"><div><p>See which campaigns went up, which went down, and the reason behind each one.</p><p class="gain">No more jumping between three ad managers.</p></div></div></li>
+          <li data-step="today"><h3><button type="button" aria-expanded="false" aria-controls="s-today"><span class="num">3</span>Open Today</button></h3><div class="more" id="s-today"><div><p>This is your short list, with what each change is worth a month. Open any card to look closer.</p><p class="gain">You can start with the biggest win.</p></div></div></li>
+          <li data-step="evidence"><h3><button type="button" aria-expanded="false" aria-controls="s-evidence"><span class="num">4</span>Check the evidence, then approve</button></h3><div class="more" id="s-evidence"><div><p>See exactly what will change, the likely range, the risk and the proof. Say yes, or set it aside.</p><p class="gain">Nothing moves until you press the button.</p></div></div></li>
+          <li data-step="plan"><h3><button type="button" aria-expanded="false" aria-controls="s-plan"><span class="num">5</span>Watch the result</button></h3><div class="more" id="s-plan"><div><p>Approved work moves across the Action Plan. After a week or two you see what it earned against what was expected.</p><p class="gain">You learn what worked, not just what was done.</p></div></div></li>
+          <li data-step="brief"><h3><button type="button" aria-expanded="false" aria-controls="s-brief"><span class="num">6</span>Share the week</button></h3><div class="more" id="s-brief"><div><p>Every Monday the brief is ready. Share a link, save a PDF, or send the client version.</p><p class="gain">Your report is done before the first meeting.</p></div></div></li>
+        </ol>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="wrap adv" id="advantages">
+    <div class="head">
+      <h2>The checks behind the shortlist. <span>Useful evidence, without another dashboard to babysit.</span></h2>
+    </div>
+    <div class="tiles">
+
+      <article class="tile w7" data-tile>
+        <h3>Stop paying for clicks that never buy</h3>
+        <p>Agents read your search terms and hand you the ones to block.</p>
+        <div class="terms">
+          <ul>
+            <li><span>running shoes women</span><b>61 sales</b></li>
+            <li class="cut"><span>free running shoes</span><b>0 sales</b></li>
+            <li class="cut"><span>shoe repair near me</span><b>0 sales</b></li>
+            <li class="cut"><span>cheap sneakers</span><b>2 sales</b></li>
+          </ul>
+          <p class="tally"><b data-count="1455" data-pre="$">$1,455</b><span>a month, freed up</span></p>
+        </div>
+      </article>
+
+      <article class="tile w5" data-tile>
+        <h3>Replace tired ads early</h3>
+        <p>You see clicks fading while there’s still time to act.</p>
+        <svg class="curve" viewBox="0 0 400 170" role="img" aria-label="Click rate over 14 days: one ad falls from 1.90% to 1.36%, another rises from 1.40% to 2.20%.">
+          <path class="grid" d="M0 20H400M0 80H400M0 140H400"/>
+          <path class="line up-l" pathLength="1" d="M6 122C60 119 90 112 140 98S250 62 300 46 360 28 392 22"/>
+          <path class="line down-l" pathLength="1" d="M6 60C50 57 90 64 140 76S240 106 290 116 360 125 392 127"/>
+          <circle class="dot" cx="392" cy="22" r="6"/><circle class="dot bad" cx="392" cy="127" r="6"/>
+        </svg>
+        <p class="ends"><span><b class="good">2.20%</b> Summer reel, rising</span><span><b class="badc">1.36%</b> Static ad, worn out</span></p>
+      </article>
+
+      <article class="tile w5" data-tile>
+        <h3>Copy the openings that hold people</h3>
+        <p>See which TikTok videos keep viewers past the first seconds.</p>
+        <ul class="meter">
+          <li><span>Creator try-on</span><i style="--v:84%"></i><b>42%</b></li>
+          <li><span>Green screen</span><i style="--v:74%"></i><b>37%</b></li>
+          <li><span>30-day wear</span><i style="--v:62%"></i><b>31%</b></li>
+          <li class="low"><span>Close-up</span><i style="--v:48%"></i><b>24%</b></li>
+        </ul>
+        <p class="key">The line marks 30%, where an opening starts to struggle.</p>
+      </article>
+
+      <article class="tile w7" data-tile>
+        <h3>Put your next dollar where it earns more</h3>
+        <p>Same total budget, better split. Moves are capped, so you change a little and check.</p>
+        <div class="shift">
+          <div><span>TikTok</span><b data-count="10200" data-from="12000" data-pre="$">$10,200</b><i style="--a:49.8%;--b:42.3%"></i></div>
+          <em aria-hidden="true">$1,800</em>
+          <div><span>Google</span><b data-count="24100" data-from="22300" data-pre="$">$24,100</b><i style="--a:92.5%;--b:100%"></i></div>
+        </div>
+        <p class="key">Weekly spend. The agent’s estimate for this move is $14,900 to $21,300 a month.</p>
+      </article>
+
+      <article class="tile w7" data-tile>
+        <h3>Pay the creators who pay you back</h3>
+        <p>See what each creator brings in for every dollar of their fee.</p>
+        <ul class="meter">
+          <li><span>Alex</span><i style="--v:98%"></i><b>4.9x</b></li>
+          <li><span>Taylor</span><i style="--v:74%"></i><b>3.7x</b></li>
+          <li class="low"><span>Sarah</span><i style="--v:46%"></i><b>2.3x</b></li>
+          <li class="low"><span>Mia</span><i style="--v:46%"></i><b>2.3x</b></li>
+        </ul>
+        <p class="key">The line marks the 3.0x target.</p>
+      </article>
+
+      <article class="tile w5 t-soft" data-tile>
+        <h3>Know if it worked</h3>
+        <p>Every change gets a check-in, with the result next to the estimate.</p>
+        <div class="result">
+          <b data-count="380" data-pre="+$">+$380</b>
+          <div class="band"><i></i><u></u></div>
+          <p>Expected $233 to $420 after 14 days. It landed inside the range.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="budget" id="budget">
+    <div class="wrap budget-grid">
+      <div class="budget-copy">
+        <h2>Same three platforms. <span>Three very different answers.</span></h2>
+        <p>Ask what a dollar of ad spend brings back and it depends who’s counting. Switch between them.</p>
+        <div class="seg" role="group" aria-label="How to count the return">
+          <button type="button" data-mode="reported" aria-pressed="true">Platforms say</button>
+          <button type="button" data-mode="click" aria-pressed="false">Last click says</button>
+          <button type="button" data-mode="next" aria-pressed="false">Next dollar</button>
+        </div>
+        <p class="budget-note" id="modeNote" aria-live="polite">Each platform grades its own work. Meta, Google and TikTok can all claim the same order.</p>
+      </div>
+      <div class="chart" id="chart">
+        <p class="chart-title" id="chartTitle">Revenue per $1 spent, as each platform reports it</p>
+        <div class="row" data-k="google"><span class="row-name">Google</span><div class="track"><i class="fill"></i><i class="range"></i></div><span class="row-val">$4.87</span><span class="verdict">Scale</span></div>
+        <div class="row" data-k="meta"><span class="row-name">Meta</span><div class="track"><i class="fill"></i><i class="range"></i></div><span class="row-val">$4.02</span><span class="verdict">Hold</span></div>
+        <div class="row" data-k="tiktok"><span class="row-name">TikTok</span><div class="track"><i class="fill"></i><i class="range"></i></div><span class="row-val">$2.44</span><span class="verdict">Trim</span></div>
+        <p class="fine">Sample store, last 30 days. Next-dollar figures are estimates from how revenue moved with spend. They aren’t proof, and the product tells you that too.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap ask" id="ask">
+    <div class="ask-chat">
+      <h2>Ask why. <span>Get the numbers behind it.</span></h2>
+      <div class="chips" role="group" aria-label="Example questions">
+        <button type="button" data-q="0" aria-pressed="true">What search terms are wasted?</button>
+        <button type="button" data-q="1" aria-pressed="false">Why did ROAS drop?</button>
+        <button type="button" data-q="2" aria-pressed="false">Where should I scale?</button>
+      </div>
+      <div class="chat" aria-live="polite">
+        <p class="q" id="q">What search terms are wasted?</p>
+        <div class="a"><p id="a">Three terms are spending money but barely selling: $1,455 in this period. They read as low intent (“free”, “cheap”, “repair”), so blocking them is low risk.</p><p class="src" id="src">Based on the Google Ads search terms report</p></div>
+      </div>
+    </div>
+    <div class="printer"><div class="feed"><article class="brief" aria-labelledby="briefT">
+      <p class="brief-k">Every Monday</p>
+      <h3 id="briefT">Week in review</h3>
+      <dl>
+        <div><dt>Store revenue</dt><dd>$189,013</dd></div>
+        <div><dt>Ad spend</dt><dd>$65,834</dd></div>
+        <div><dt>Revenue per ad dollar</dt><dd>2.87x</dd></div>
+      </dl>
+      <ul>
+        <li><span>Performance Max moved spend into stock that sells</span><b class="up">+$2,563</b></li>
+        <li><span>Retargeting pool is saturating</span><b class="down">−$1,772</b></li>
+      </ul>
+      <p class="brief-f">A one-page brief you can forward as it is, plus a client report you can edit.</p>
+    </article></div></div>
+  </section>
+
+  <section class="geo" id="ai-search">
+    <div class="wrap geo-grid">
+      <div>
+        <h2>Shoppers ask AI now. <span>Can it read your store?</span></h2>
+        <p>If your prices and sizes load with JavaScript, many AI crawlers never see them. AIgentZ audits your site the way they read it, then writes the fixes.</p>
+        <ul class="plain">
+          <li>Finds product details AI can’t see</li>
+          <li>Spots facts your own pages disagree on, like two return windows</li>
+          <li>Rewrites passages so they’re easy to quote</li>
+          <li>Generates robots.txt, llms.txt and structured data</li>
+        </ul>
+      </div>
+      <div class="see">
+        <table>
+          <caption>One product page, read two ways</caption>
+          <thead><tr><td></td><th scope="col">A shopper sees</th><th scope="col">An AI crawler gets</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Title</th><td>Cloudline Wide</td><td>Cloudline Wide</td></tr>
+            <tr><th scope="row">Price</th><td>$128</td><td class="miss">Missing</td></tr>
+            <tr><th scope="row">Widths</th><td>Standard, wide, extra wide</td><td class="miss">Missing</td></tr>
+            <tr><th scope="row">Sizes</th><td>US 6–15</td><td class="miss">Missing</td></tr>
+            <tr><th scope="row">Returns</th><td>Free within 30 days</td><td class="miss">Missing</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap control" id="control">
+    <h2>It can’t spend a dollar without you. <span>And you can change your mind.</span></h2>
+    <div class="control-grid">
+      <div>
+        <h3>What it can do</h3>
+        <ul class="plain">
+          <li>Read performance, creatives and search terms</li>
+          <li>Spot waste and find room to grow</li>
+          <li>Make the changes you approve, using edit access you grant separately</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What it can’t do</h3>
+        <ul class="plain cant">
+          <li>Change campaigns or budgets without your approval</li>
+          <li>Post or publish anything</li>
+          <li>Read data outside the accounts you choose</li>
+        </ul>
+      </div>
+      <div>
+        <h3>If you change your mind</h3>
+        <ul class="plain">
+          <li>Undo an approval on the spot</li>
+          <li>Revert it later from your approval history</li>
+          <li>Disconnect an account any time</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap faq" id="faq">
+    <div class="faq-side">
+      <h2>Questions</h2>
+      <p>Rather see for yourself? The sample store is the full dashboard, filled with example data.</p>
+      <a class="btn btn-ghost" href="https://marketing-dashboard-new-sooty.vercel.app/">Explore a sample store</a>
+    </div>
+    <div>
+      <details><summary>What do I need to get started?</summary><p>One ad account: Meta, Google or TikTok. Connect a second to compare channels, and Shopify to see total store revenue against total ad spend.</p></details>
+      <details><summary>Does it get edit access to my ad accounts?</summary><p>Not at first. It starts with read access. The first time you approve a change, it asks for edit access to that one account.</p></details>
+      <details><summary>How reliable are the estimates?</summary><p>They’re estimates, so each one comes with a range and a confidence level. After a change goes live, AIgentZ compares what happened with what it expected. That’s a before-and-after reading, not a controlled test.</p></details>
+      <details><summary>Can I look around before booking?</summary><p>Yes. <a href="https://marketing-dashboard-new-sooty.vercel.app/">Explore the sample store</a>, a working dashboard filled with example data. Approve, undo and ask anything you like; no real ad account is touched.</p></details>
+    </div>
+  </section>
+
+  <section class="end" id="book" aria-labelledby="bookT">
+    <div class="end-in" id="bookIn">
+      <div class="book-copy">
+        <h2 id="bookT">Book a live demo.</h2>
+        <p>Spend 45 minutes with us. Tell us which channels you use and what you’d like to see, and we’ll build the walkthrough around that.</p>
+        <p>Pick any day and any hour that’s open. Times show in your own timezone.</p>
+        <div class="agenda" id="agenda">
+          <h3>In your 45 minutes</h3>
+          <ul>
+            <li data-for="Meta"><img class="brand-logo" src="https://cdn.simpleicons.org/meta/1877F2" alt=""><p><b>Meta</b> Ads that are wearing out</p></li>
+            <li data-for="Google"><img class="brand-logo" src="https://cdn.simpleicons.org/googleads/4285F4" alt=""><p><b>Google</b> Searches that spend and never sell</p></li>
+            <li data-for="TikTok"><img class="brand-logo" src="https://cdn.simpleicons.org/tiktok/111111" alt=""><p><b>TikTok</b> Openings that hold viewers</p></li>
+            <li><svg class="glyph" viewBox="0 0 56 50" aria-hidden="true"><rect class="g-a" x="10" y="6" width="14" height="38" rx="3"/><rect class="g-b" x="32" y="6" width="14" height="38" rx="3"/></svg><p><b>Budget</b> Where your next dollar earns more</p></li>
+            <li><svg class="glyph" viewBox="0 0 56 50" aria-hidden="true"><path d="M9 9H47V34H26L16 43V34H9Z" stroke-linejoin="round"/></svg><p><b>You</b> <span id="agendaAsk">Whatever you want to see</span></p></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="book" id="bookCard">
+        <div class="book-head">
+          <h3 id="bookStep" tabindex="-1">Your details</h3>
+          <span id="bookCount">Step 1 of 2</span>
+        </div>
+
+        <form id="bookForm" novalidate>
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name">
+            <p class="err" id="e-name"></p>
+          </div>
+          <div class="field">
+            <label for="f-email">Work email</label>
+            <input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" required aria-describedby="e-email">
+            <p class="err" id="e-email"></p>
+          </div>
+          <div class="field wide">
+            <label for="f-site">Company or store website</label>
+            <input id="f-site" name="site" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="yourstore.com" required aria-describedby="e-site">
+            <p class="err" id="e-site"></p>
+          </div>
+          <fieldset class="field wide">
+            <legend>Where do you run ads? <span>Optional</span></legend>
+            <div class="picks">
+              <label><input type="checkbox" name="platforms" value="Meta"><span>Meta</span></label>
+              <label><input type="checkbox" name="platforms" value="Google"><span>Google</span></label>
+              <label><input type="checkbox" name="platforms" value="TikTok"><span>TikTok</span></label>
+            </div>
+          </fieldset>
+          <div class="field wide">
+            <label for="f-see">What do you want to see? <span>Optional</span></label>
+            <textarea id="f-see" name="see" rows="3" maxlength="600"></textarea>
+          </div>
+          <div class="wide book-go">
+            <button class="btn btn-teal" type="submit">Choose a time</button>
+            <p>Your details go to Cal.com, which runs our calendar.</p>
+          </div>
+        </form>
+
+        <div id="bookCal" hidden>
+          <div class="book-who"><p id="bookWho"></p><button class="btn btn-quiet btn-sm" id="bookBack" type="button">Edit details</button></div>
+          <p class="book-msg" id="bookMsg" role="status"></p>
+          <div id="calInline"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <svg width="106" height="18" role="img" aria-label="AIgentZ"><use href="#logo"/></svg>
+  <nav aria-label="Footer"><a href="#how">How it works</a><a href="#use">How to use it</a><a href="#advantages">Advantages</a><a href="#control">Control</a><a href="#faq">Questions</a><a href="#book">Book a live demo</a></nav>
+  <p>Figures on this page come from a sample store.</p>
+</footer>
+</script>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

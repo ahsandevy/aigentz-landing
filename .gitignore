@@ -1,0 +1,16 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# logs
+*.log
+
+# editor and AI tool folders
+.agents/
+.claude/
+.codex/
+.cursor/
+.playwright-mcp/
+
+.DS_Store
+Thumbs.db
