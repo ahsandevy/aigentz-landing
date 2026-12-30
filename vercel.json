@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "buildCommand": "vite build && cp config.js main.js booking.js favicon.svg dist/ && cp -r screens fonts dist/",
+  "outputDirectory": "dist"
+}
