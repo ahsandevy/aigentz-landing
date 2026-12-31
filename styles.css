@@ -45,6 +45,7 @@ h3{font:600 1rem/1.35 var(--body)}
 /* nav */
 .nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:.7rem max(clamp(1.25rem,4vw,3rem),50% - 580px);background:#ffffffc7;backdrop-filter:blur(18px) saturate(120%);-webkit-backdrop-filter:blur(18px) saturate(120%);border-bottom:1px solid #12191b12}
 .nav-logo{display:flex;padding:.4rem 0}
+.menu-btn{display:none}
 .nav nav{display:flex;gap:clamp(1rem,2vw,1.75rem);margin-left:auto;font-size:.875rem}
 .nav nav a,.foot a{text-decoration:none;color:var(--ink-2);padding:.4rem 0;transition:color .15s}
 .nav nav a:hover,.foot a:hover{color:var(--ink)}
@@ -377,7 +378,7 @@ caption{margin:0 0 .75rem;font:600 1rem/1.4 var(--body);text-align:left}
 .foot nav{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
 
 @media (max-width:800px){
-  .tile{display:flex;width:100%;min-height:0;padding-block:1.5rem;overflow:visible}
+  .tile{display:flex;flex-direction:column;width:100%;min-height:0;padding-block:1.5rem;overflow:visible}
   .tile>*{grid-column:auto!important;grid-row:auto!important;width:100%;max-width:100%}
   .tile>:is(.terms,.curve,.meter,.shift,.result){order:1;margin:0 0 1rem}
   .tile h3{order:2}.tile h3+p{order:3}.tile .ends,.tile .key{order:4;margin-top:.75rem}
@@ -385,6 +386,20 @@ caption{margin:0 0 .75rem;font:600 1rem/1.4 var(--body);text-align:left}
 }
 @media (max-width:960px){
   .nav nav{display:none}
+  .nav .btn{margin-left:auto}
+  .menu-btn{display:inline-grid;place-items:center;width:44px;height:44px;margin-right:-.6rem;padding:0;border:0;border-radius:10px;background:transparent;color:var(--ink);cursor:pointer}
+  .menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:18px;height:1.5px;border-radius:2px;background:currentColor;transition:transform .2s,opacity .2s}
+  .menu-btn span{position:relative}
+  .menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+  .menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+  .nav.open .menu-btn span{background:transparent}
+  .nav.open .menu-btn span::before{transform:translateY(6px) rotate(45deg)}
+  .nav.open .menu-btn span::after{transform:translateY(-6px) rotate(-45deg)}
+  .nav.open nav{position:absolute;top:100%;left:0;right:0;display:flex;flex-direction:column;gap:0;margin:0;padding:.4rem clamp(1.25rem,4vw,3rem) 1rem;background:#fff;border-bottom:1px solid var(--line-2);box-shadow:0 18px 30px -18px #12191b40;font-size:1rem}
+  .nav.open nav a{display:flex;align-items:center;min-height:48px;padding:0;border-bottom:1px solid var(--line)}
+  .nav.open nav a:last-child{border-bottom:0}
+  .foot a{display:inline-flex;align-items:center;min-height:44px}
+  .faq a{display:inline-block;padding-block:.6rem;margin-block:-.6rem}
   .tour,.budget-grid,.ask,.geo-grid,.faq,.end-in{grid-template-columns:minmax(0,1fr)}
   .list{display:block}
   .list h2{padding:.6rem .75rem .65rem;font-size:1.0625rem}
@@ -396,7 +411,7 @@ caption{margin:0 0 .75rem;font:600 1rem/1.4 var(--body);text-align:left}
   .tour-view{order:0}
   .steps{min-height:0;align-content:start}
   .w7,.w5{grid-column:1/-1}
-  .tile{display:flex;min-height:0;padding-block:2rem}
+  .tile{display:flex;flex-direction:column;min-height:0;padding-block:2rem}
   .tile+ .tile{padding-left:0;border-left:0;border-top:1px solid var(--line-2)}
   .tile>:is(.terms,.curve,.meter,.shift,.result){order:1;margin:0 0 1.25rem}
   .tile h3{order:2}.tile h3+p{order:3}.tile .ends,.tile .key{order:4;margin-top:1rem}

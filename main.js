@@ -253,3 +253,20 @@ $('.chips').addEventListener('click', e => {
     [{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none' }],
     { duration: 380, delay: i * 380, easing: 'cubic-bezier(.2,.75,.2,1)', fill: 'backwards' }));
 });
+
+/* phone menu */
+{
+  const bar = $('.nav'), btn = $('.menu-btn');
+  if (bar && btn) {
+    const set = (open) => {
+      bar.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open);
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    btn.addEventListener('click', () => set(!bar.classList.contains('open')));
+    $$('#navMenu a').forEach((a) => a.addEventListener('click', () => set(false)));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && bar.classList.contains('open')) { set(false); btn.focus(); } });
+    document.addEventListener('click', (e) => { if (!bar.contains(e.target)) set(false); });
+    matchMedia('(min-width: 961px)').addEventListener('change', (m) => { if (m.matches) set(false); });
+  }
+}
